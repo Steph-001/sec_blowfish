@@ -3,9 +3,9 @@ title: Walking in their Tracks
 linkTitle: Aboriginals
 date: '2025-07-29T15:15:02+02:00'
 draft: false
-weight: 1
+weight: 15
 featureimage: p129.png
-description: ''
+description: "How is today's Australia shaped by ancestral cultures?"
 lexicon:
 - term: diversity
   definition: diversité
@@ -105,7 +105,6 @@ lexicon:
   stressed: abor*igine
 showTableOfContents: true
 ---
-<h1 align="center" style="font-size: 34px;">How is today's Australia shaped by ancestral cultures?</h1>
 ### A - From generations to generations
 
 #### Video: Living with the oldest culture on Earth, <i>Seek Disconfort</i>, 2023.

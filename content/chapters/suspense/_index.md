@@ -3,11 +3,11 @@ title: Suspense Makers
 linkTitle: Suspense
 date: '2026-02-08T18:57:48+01:00'
 draft: false
-weight: 1
-featureimage: 2_covers.png
+weight: 10
+featureimage: alfred.webp 
 description: Why do we love Anglo-Saxon suspense makers?
-lexicon: null
 showTableOfContents: true
+lexicon:
 ---
 {{< spacer height="2rem" >}}
 

@@ -3,9 +3,9 @@ title: Cowboys Ride Back
 linkTitle: Cowboys Ride Back
 date: '2025-11-01T11:24:39+01:00'
 draft: false
-weight: 1
-featureimage: p39.png
-description: ''
+weight: 20
+featureimage: br.jpg
+description: 'How has the archetypal figure of the cowboy evolved in American artistic creation?'
 lexicon:
 - term: gun
   definition: arme
@@ -90,6 +90,7 @@ lexicon:
   stressed: (to) r*ide a h*orse
 showTableOfContents: true
 ---
+
 {{< responsive-image src="timeline.png" max_width="100%" align="left" >}}
 
 ## A - An American Hero

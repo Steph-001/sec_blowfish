@@ -3,9 +3,9 @@ title: From a Flop to the Top
 linkTitle: Flop to Top
 date: '2025-08-10T08:42:35+02:00'
 draft: false
-weight: 1
+weight: 25
 featureimage: poster.webp
-description: ''
+description: 'Can failure be part of a successful career?'
 lexicon:
 - term: (to) dream
   definition: rêver
