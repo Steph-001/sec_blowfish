@@ -186,6 +186,105 @@ Dans `assets/css/custom.css` : `.article-link--simple` reçoit un border bleu
 - `assets/css/custom.css` — cadres bleus sur `.article-link--simple`
 - `content/chapters/*/` — 5 chapitres actifs
 
+## Modèle de chapitre (référence : aboriginals)
+
+La page `content/chapters/aboriginals/_index.md` est le **modèle canonique**
+pour tous les chapitres de sec/. Tous les autres chapitres doivent suivre
+strictement ce pattern.
+
+### Hiérarchie de titres
+
+```markdown
+## A - Section principale          ← h2, lettre + titre
+### 1. Premier sous chapitre        ← h3, numéroté
+#### Video: description courte      ← h4, label par média (optionnel)
+<media>
+### 2. Deuxième sous chapitre
+#### …
+<media>
+
+## B - Section principale
+### 1. …
+…
+```
+
+- `## A/B/C` (h2) pour les sections principales — **jamais h3**.
+- `### 1. / ### 2. / ### 3.` (h3) numérotés pour les sous-sections.
+- `#### Video: …` ou `#### …:` (h4) optionnel, label par bloc média.
+- Les niveaux supérieurs (h1) sont gérés par le layout via le frontmatter
+  `description:` — ne JAMAIS écrire un `#` dans le markdown du chapitre.
+
+### Médias
+
+**Vidéo** — toujours wrappée dans `video-plus-card-wrapper` à 100%, qui
+contient uniquement la vidéo + sa card-caption :
+
+```markdown
+<div class="video-plus-card-wrapper mb-4" style="max-width:100%;">
+
+{{< local-video src="X.mp4" poster="X.png" max_width="100%" align="left">}}
+
+<div class="card">
+  <div class="card-body">
+    <p class="card-text text-justify">Légende.</p>
+  </div>
+</div>
+</div>
+```
+
+**Image fullscreen** — défaut, pas d'arguments inutiles ; card-caption à
+côté (pas dans un wrapper) :
+
+```markdown
+{{< fullscreen-image src="X.png" >}}
+<div class="card">
+  <div class="card-body">
+    <p class="card-text text-justify">Légende.</p>
+  </div>
+</div>
+```
+
+**PDF** — rasterisé en images empilées + bouton "Download PDF". Toujours
+`max_width="100%"` (Docsy-style sur sec/) :
+
+```markdown
+{{< pdf src="document.pdf" max_width="100%" >}}
+```
+
+⚠️ Avant qu'un PDF s'affiche en mode rasterisé, il faut le convertir via
+le script `scripts/convert_pdfs.py` (cf. *Commandes utiles* plus bas).
+
+**Audio** — défaut 100% sur sec/ :
+
+```markdown
+{{< audio src="X.mp3" width="100%" rounded="true" >}}
+```
+
+### Spacers
+
+- Ne PAS ajouter de spacer entre un heading (`##`/`###`/`####`) et le
+  média qui suit. Le margin du heading suffit.
+- Ajouter `{{< spacer height="1rem" >}}` UNIQUEMENT entre 2 médias qui se
+  suivent **sans heading entre eux** (rare). Exemple aboriginals : entre
+  la card Baker Boy et la vidéo p129.
+
+### Cards-captions
+
+- Toutes les `<div class="card">` reçoivent automatiquement le styling
+  Bootstrap-like via `assets/css/custom.css` (cadre subtil, padding,
+  fond clair/sombre).
+- Largeur fixée à **92%** des médias (légèrement plus étroite, pour le
+  contraste visuel).
+- Mode sombre géré.
+
+### Span-classes legacy supportées
+
+Le markdown peut continuer à utiliser ces classes Bootstrap (CSS dédié) :
+
+- `text-primary` — bleu accent (lien-color du thème)
+- `fw-bold` — gras
+- `text-justify` — texte justifié
+
 ## Commandes utiles
 
 ```bash
@@ -197,4 +296,13 @@ file content/chapters/foo/bar.jpg
 
 # lister fichiers trackés par Git (vérifier qu'il n'y a pas de vidéos)
 git ls-files | grep -c mp4   # doit renvoyer 0
+
+# convertir TOUS les PDFs d'un site Hugo en images empilées
+# (le shortcode pdf.html bascule alors automatiquement en mode rasterisé)
+python3 ~/Sync/scripts/convert_pdfs.py ~/Sync/sec    # (ou prem/, term/)
+
+# options : -f pour forcer la reconversion ; -r 200 pour DPI plus élevé
+python3 ~/Sync/scripts/convert_pdfs.py -r 200 -f ~/Sync/sec
+
+# prérequis (Mac) : brew install poppler   (fournit pdftoppm)
 ```

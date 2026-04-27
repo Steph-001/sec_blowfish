@@ -56,55 +56,85 @@ showTableOfContents: true
 ---
 ## A - No Pain no Gain
 
-{{< fullscreen-image src="skater.png" max_width="80%" align="right" >}}
 
-{{< spacer height="2rem" >}}
+### 1. Premier sous chapitre
 
-<!--
-{{< fullscreen-image src="stairway.png" max_width="80%" align="right" >}}
 
--->
-{{< fullscreen-image src="modals.png" max_width="80%" align="right" >}}
-
-{{< spacer height="2rem" >}}
-
-{{< audio src="mark.mp3" width="500px" rounded="true" >}}
-## B - Lesson from Abraham Lincoln
+{{< fullscreen-image src="skater.png" >}}
+<div class="card">
+  <div class="card-body">
+    <p class="card-text text-justify">Caption à renseigner.</p>
+  </div>
+</div>
 
 {{< spacer height="1rem" >}}
 
+{{< fullscreen-image src="modals.png" >}}
+<div class="card">
+  <div class="card-body">
+    <p class="card-text text-justify">Caption à renseigner.</p>
+  </div>
+</div>
+
+
+### 2. Deuxième sous chapitre
+
+{{< audio src="mark.mp3" width="100%" rounded="true" >}}
+
+
+## B - Lesson from Abraham Lincoln
+
+
+### 1. Premier sous chapitre
+
 {{< fullscreen-image src="abe.jpg" >}}
+<div class="card">
+  <div class="card-body">
+    <p class="card-text text-justify">Caption à renseigner.</p>
+  </div>
+</div>
 
-{{< spacer height="2rem" >}}
+{{< pdf src="abe_failure.pdf" max_width="100%" >}}
 
-{{< pdf src="abe_failure.pdf" max-width="100%" max_width="350px" align="right" >}}
 
-{{< spacer height="2rem" >}}
+### 2. Deuxième sous chapitre
 
-{{< local-video src="trailer.mp4" poster="poster.webp" max_width="80%" align="left">}}
+<div class="video-plus-card-wrapper mb-4" style="max-width:100%;">
 
-## D - An old typewriter and a big idea...
+{{< local-video src="trailer.mp4" poster="poster.webp" max_width="100%" align="left">}}
 
-{{< fullscreen-image src="jkrowling.jpg" max_width="80%" align="right" >}}
+<div class="card">
+  <div class="card-body">
+    <p class="card-text text-justify">Caption à renseigner.</p>
+  </div>
+</div>
+</div>
 
-<p style="text-align: center;">
-  J.K. Rowling at Harvard University in 2008
-</p>
 
-### Speech part 1
+## C - An old typewriter and a big idea...
 
-{{< spacer height="2rem" >}}
 
-{{< audio src="speech_1.mp3" width="500px" rounded="true" >}}
-### Speech part 2
+### 1. Premier sous chapitre
 
-{{< spacer height="2rem" >}}
+{{< fullscreen-image src="jkrowling.jpg" >}}
+<div class="card">
+  <div class="card-body">
+    <p class="card-text text-justify">J.K. Rowling at Harvard University in 2008.</p>
+  </div>
+</div>
 
-{{< audio src="speech_2.mp3" width="500px" rounded="true" >}}
 
-### Extract
+### 2. Rowling's Harvard speech
 
-{{< spacer height="2rem" >}}
+#### Speech part 1
 
-{{< audio src="extract.mp3" width="500px" rounded="true" >}}
+{{< audio src="speech_1.mp3" width="100%" rounded="true" >}}
+
+#### Speech part 2
+
+{{< audio src="speech_2.mp3" width="100%" rounded="true" >}}
+
+#### Extract
+
+{{< audio src="extract.mp3" width="100%" rounded="true" >}}
 

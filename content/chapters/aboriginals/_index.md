@@ -105,13 +105,15 @@ lexicon:
   stressed: abor*igine
 showTableOfContents: true
 ---
-### A - From generations to generations
+## A - From generations to generations
+
+
+### 1. Premier sous chapitre
+
 
 #### Video: Living with the oldest culture on Earth, <i>Seek Disconfort</i>, 2023.
 
-{{< spacer height="2rem" >}}
-
-<div class="video-plus-card-wrapper mb-4" style="max-width:560px;">
+<div class="video-plus-card-wrapper mb-4" style="max-width:100%;">
 
 {{< local-video src="p126.mp4" poster="p126.png" max_width="100%" align="left">}}
 
@@ -123,15 +125,23 @@ showTableOfContents: true
 
 {{< pdf src="abc.pdf" max_width="100%" >}}
 
+
+### 2. Deuxième sous chapitre
+
 {{< fullscreen-image src="p127.png" >}}
 <div class="card">
   <div class="card-body">
     <p class="card-text text-justify"> <i> The Rainbow Serpent by Alyssa Mason</i>from the Stick Mob collective. </p>
   </div>
 </div>
+
 ## B - The art of story telling
 
-<div class="video-plus-card-wrapper mb-4" style="max-width:560px;">
+
+### 1. Premier sous chapitre
+
+
+<div class="video-plus-card-wrapper mb-4" style="max-width:100%;">
 
 {{< local-video src="p128.mp4" poster="p128_2.png" max_width="100%" align="left">}}
 
@@ -143,14 +153,19 @@ showTableOfContents: true
 
 {{< pdf src="munki.pdf" max_width="100%" >}}
 
-{{< responsive-image src="p128.png" >}}
+
+### 2. Deuxième sous chapitre
+
+{{< fullscreen-image src="p128.png" >}}
 <div class="card">
   <div class="card-body">
     <p class="card-text text-justify">Baker Boy among finalists at National Indigenous Music Awards, 2022.</p>
   </div>
 </div>
 
-<div class="video-plus-card-wrapper mb-4" style="max-width:560px;">
+{{< spacer height="1rem" >}}
+
+<div class="video-plus-card-wrapper mb-4" style="max-width:100%;">
 
 {{< local-video src="p129.mp4" poster="p129.png" max_width="100%" align="left">}}
 
@@ -161,9 +176,15 @@ showTableOfContents: true
 </div>
 
 ## C - Preserving tradidions
+
+
+### 1. Premier sous chapitre
+
+
+
 #### Video: First languages Australia: The importance of languages.
 
-<div class="video-plus-card-wrapper mb-4" style="max-width:560px;">
+<div class="video-plus-card-wrapper mb-4" style="max-width:100%;">
 
 {{< local-video src="p130.mp4" poster="p130.png" max_width="100%" align="left">}}
 
@@ -173,12 +194,20 @@ showTableOfContents: true
   </div>
 </div>
 
-{{< responsive-image src="p130_2.png" >}}
+
+#### carte
+
+{{< fullscreen-image src="p130_2.png" >}}
 <div class="card">
   <div class="card-body">
     <p class="card-text text-justify">There are <span class="text-primary fw-bold">300 languages </span>in Australia, including many Indigenous languages and dialects. These are vital for First Nations People, who represent 3% of the population, as they are part of their <span class="text-primary fw-bold">cultural identity</span>. Today, many languages are at <span class="text-primary fw-bold">risk of extinction</span> and communities are trying to preserve them and maintain <span class="text-primary fw-bold">cultural diversity</span> in Australia. </p>
   </div>
 </div>
+
+### 2. La dance
+
+#### photo de danceurs
+
 
 {{< responsive-image src="p131.png" >}}
 <div class="card">
