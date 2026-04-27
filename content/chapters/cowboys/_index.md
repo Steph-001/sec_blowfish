@@ -91,29 +91,27 @@ lexicon:
 showTableOfContents: true
 ---
 
-{{< responsive-image src="timeline.png" max_width="100%" align="left" >}}
+{{< responsive-image src="timeline.png" >}}
 
 ## A - An American Hero
 
 ### Document one
 
-<div style="max-width:560px;">
 {{< pdf src="Hero.pdf" max_width="100%" >}}
-</div>
 
 ### Document two
+
 ####  Hollywood Cowboys, <i> American Experience | PBS</i>, 2022. 
 
-{{< spacer height="2rem" >}}
+<div class="video-plus-card-wrapper mb-4" style="max-width:100%;">
 
-<div class="video-plus-card-wrapper mb-4" style="max-width:560px;">
-
-{{< local-video src="p36.mp4" poster="p36.png" max_width="100%" >}}
+{{< local-video src="p36.mp4" poster="p36.png" max_width="100%" align="left">}}
 
 <div class="card">
   <div class="card-body">
     <p class="card-text text-justify">Movie poster from <i> The Searchers</i>, John Ford, 1956.</p>
   </div>
+</div>
 </div>
 
 ## B - Debunking the myth
@@ -122,17 +120,21 @@ showTableOfContents: true
 
 ####  The Black Cowboys Hollywood Tried to Hide , <i> American Experience | PBS</i>, 2022. 
 
-<div class="video-plus-card-wrapper mb-4" style="max-width:560px;">
+<div class="video-plus-card-wrapper mb-4" style="max-width:100%;">
 
-{{< local-video src="p38b.mp4" poster="p38.png" max_width="100%" >}}
+{{< local-video src="p38b.mp4" poster="p38.png" max_width="100%" align="left">}}
+
+</div>
 
 ### Document two
 
 #### Bass Reeves, an Untold Legend of the Old West , <i> CBS Sunday Morning</i>, 2023. 
 
-<div class="video-plus-card-wrapper mb-4" style="max-width:560px;">
+<div class="video-plus-card-wrapper mb-4" style="max-width:100%;">
 
-{{< local-video src="p38.mp4" poster="p38_2.png" max_width="100%" >}}
+{{< local-video src="p38.mp4" poster="p38_2.png" max_width="100%" align="left">}}
+
+</div>
 
 ### Document three
 

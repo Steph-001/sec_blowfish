@@ -9,30 +9,28 @@ description: Why do we love Anglo-Saxon suspense makers?
 showTableOfContents: true
 lexicon:
 ---
-{{< spacer height="2rem" >}}
+## A - Introduction
 
-### A - Introduction
-{{< fullscreen-image src="1_lead in.jpg" max_width="80%" align="right" >}}
+{{< fullscreen-image src="1_lead in.jpg" >}}
 
-{{< spacer height="2rem" >}}
+{{< spacer height="1rem" >}}
 
-<div class="video-plus-card-wrapper mb-4" style="max-width: 80%;">
+<div class="video-plus-card-wrapper mb-4" style="max-width:100%;">
 
 {{< local-video src="trailer.mp4" max_width="100%" align="left">}}
 
-</div>
-
+<div class="card">
   <div class="card-body">
-    <p class="card-text text-justify"> <i>The Birds, </i> Alfred Hitchcock, 1963.</p>
+    <p class="card-text text-justify"><i>The Birds, </i> Alfred Hitchcock, 1963.</p>
   </div>
 </div>
+</div>
 
-{{< spacer height="2rem" >}}
 
-### B - A variety of British suspense makers
-{{< fullscreen-image src="2_covers.png" max_width="80%" align="right" >}}
+## B - A variety of British suspense makers
 
-<div class="card" style="max-width: 80%; clear: left;">
+{{< fullscreen-image src="2_covers.png" >}}
+<div class="card">
   <div class="card-body">
     <p class="card-text text-justify"><span class="text-primary fw-bold">Match the description with the literary genre</span></p>
     <p class="card-text text-justify"><span class="text-primary fw-bold">Murder mystery:</span> The protagonist tracks down the truth but can only get in danger when he/she approaches the truth.</p>
@@ -43,38 +41,37 @@ lexicon:
   </div>
 </div>
 
-### C - Suspense according to Alfred Hitchcock
 
-{{< spacer height="2rem" >}}
+## C - Suspense according to Alfred Hitchcock
 
-<div class="video-plus-card-wrapper mb-4" style="max-width: 80%;">
+<div class="video-plus-card-wrapper mb-4" style="max-width:100%;">
 
 {{< local-video src="3_Hitchcock.mp4" max_width="100%" align="left">}}
 
 </div>
 
-### D - The Lost Phone
 
-{{< spacer height="2rem" >}}
+## D - The Lost Phone
 
-{{< pdf src="5_Lost Phone.pdf" max_width="80%" align="left" >}}
+{{< pdf src="5_Lost Phone.pdf" max_width="100%" >}}
 
-### E - The Shining
-{{< fullscreen-image src="screen.png" max_width="80%" align="right" >}}
 
-{{< spacer height="2rem" >}}
+## E - The Shining
 
-{{< fullscreen-image src="6_the_shining.jpg" max_width="80%" align="right" >}}
+{{< fullscreen-image src="screen.png" >}}
 
-<div class="card" style="max-width: 80%; clear: left;">
+{{< spacer height="1rem" >}}
+
+{{< fullscreen-image src="6_the_shining.jpg" >}}
+<div class="card">
   <div class="card-body">
     <p class="card-text text-justify"><span class="text-primary fw-bold"><i>The Shining</i></span>, Stanley Kubrick, 1980.</p>
   </div>
 </div>
 
-{{< spacer height="2rem" >}}
+{{< spacer height="1rem" >}}
 
-<div class="video-plus-card-wrapper mb-4" style="max-width: 80%;">
+<div class="video-plus-card-wrapper mb-4" style="max-width:100%;">
 
 {{< local-video src="7_shining.mp4" max_width="100%" align="left">}}
 

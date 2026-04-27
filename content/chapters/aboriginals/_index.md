@@ -108,7 +108,6 @@ showTableOfContents: true
 ## A - From generations to generations
 
 
-### 1. Premier sous chapitre
 
 
 #### Video: Living with the oldest culture on Earth, <i>Seek Disconfort</i>, 2023.
@@ -126,7 +125,6 @@ showTableOfContents: true
 {{< pdf src="abc.pdf" max_width="100%" >}}
 
 
-### 2. Deuxième sous chapitre
 
 {{< fullscreen-image src="p127.png" >}}
 <div class="card">
@@ -138,7 +136,6 @@ showTableOfContents: true
 ## B - The art of story telling
 
 
-### 1. Premier sous chapitre
 
 
 <div class="video-plus-card-wrapper mb-4" style="max-width:100%;">
@@ -154,7 +151,6 @@ showTableOfContents: true
 {{< pdf src="munki.pdf" max_width="100%" >}}
 
 
-### 2. Deuxième sous chapitre
 
 {{< fullscreen-image src="p128.png" >}}
 <div class="card">
@@ -178,7 +174,6 @@ showTableOfContents: true
 ## C - Preserving tradidions
 
 
-### 1. Premier sous chapitre
 
 
 
@@ -206,7 +201,6 @@ showTableOfContents: true
 
 ### 2. La dance
 
-#### photo de danceurs
 
 
 {{< responsive-image src="p131.png" >}}

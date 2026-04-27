@@ -56,65 +56,33 @@ showTableOfContents: true
 ---
 ## A - No Pain no Gain
 
-
-### 1. Premier sous chapitre
-
-
 {{< fullscreen-image src="skater.png" >}}
-<div class="card">
-  <div class="card-body">
-    <p class="card-text text-justify">Caption à renseigner.</p>
-  </div>
-</div>
 
 {{< spacer height="1rem" >}}
 
 {{< fullscreen-image src="modals.png" >}}
-<div class="card">
-  <div class="card-body">
-    <p class="card-text text-justify">Caption à renseigner.</p>
-  </div>
-</div>
 
-
-### 2. Deuxième sous chapitre
+{{< spacer height="1rem" >}}
 
 {{< audio src="mark.mp3" width="100%" rounded="true" >}}
 
 
 ## B - Lesson from Abraham Lincoln
 
-
-### 1. Premier sous chapitre
-
 {{< fullscreen-image src="abe.jpg" >}}
-<div class="card">
-  <div class="card-body">
-    <p class="card-text text-justify">Caption à renseigner.</p>
-  </div>
-</div>
 
 {{< pdf src="abe_failure.pdf" max_width="100%" >}}
 
-
-### 2. Deuxième sous chapitre
+{{< spacer height="1rem" >}}
 
 <div class="video-plus-card-wrapper mb-4" style="max-width:100%;">
 
 {{< local-video src="trailer.mp4" poster="poster.webp" max_width="100%" align="left">}}
 
-<div class="card">
-  <div class="card-body">
-    <p class="card-text text-justify">Caption à renseigner.</p>
-  </div>
-</div>
 </div>
 
 
 ## C - An old typewriter and a big idea...
-
-
-### 1. Premier sous chapitre
 
 {{< fullscreen-image src="jkrowling.jpg" >}}
 <div class="card">
@@ -123,8 +91,7 @@ showTableOfContents: true
   </div>
 </div>
 
-
-### 2. Rowling's Harvard speech
+{{< spacer height="1rem" >}}
 
 #### Speech part 1
 

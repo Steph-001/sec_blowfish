@@ -209,8 +209,12 @@ strictement ce pattern.
 ```
 
 - `## A/B/C` (h2) pour les sections principales — **jamais h3**.
-- `### 1. / ### 2. / ### 3.` (h3) numérotés pour les sous-sections.
-- `#### Video: …` ou `#### …:` (h4) optionnel, label par bloc média.
+- `### 1. / ### 2. / ### 3.` (h3) numérotés **uniquement** quand
+  l'utilisateur les a explicitement écrits dans le markdown. Ne PAS en
+  ajouter automatiquement lors d'une migration : c'est à l'utilisateur de
+  décider du grain pédagogique.
+- `#### Video: …` ou `#### …:` (h4) optionnel, label par bloc média —
+  même règle : ne pas en ajouter automatiquement.
 - Les niveaux supérieurs (h1) sont gérés par le layout via le frontmatter
   `description:` — ne JAMAIS écrire un `#` dans le markdown du chapitre.
 
