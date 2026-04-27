@@ -255,6 +255,16 @@ côté (pas dans un wrapper) :
 {{< pdf src="document.pdf" max_width="100%" >}}
 ```
 
+Pour limiter le nombre de pages affichées (utile si le PDF est long et
+qu'on veut juste montrer la 1re page) :
+
+```markdown
+{{< pdf src="long_doc.pdf" max_width="100%" max_pages="1" >}}
+```
+
+Le bouton Download pointe toujours vers le PDF complet, même si
+`max_pages` limite l'affichage.
+
 ⚠️ Avant qu'un PDF s'affiche en mode rasterisé, il faut le convertir via
 le script `scripts/convert_pdfs.py` (cf. *Commandes utiles* plus bas).
 
