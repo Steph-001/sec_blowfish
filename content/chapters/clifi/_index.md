@@ -1,61 +1,69 @@
 ---
-title: "Clifi"
+title: "Cli-fi"
 date: 2026-04-25T09:51:59+02:00
 draft: false
 weight: 5
-showTableOfContents: true   # TOC à droite sur desktop (caché sur mobile)
-# taught: YYYY-MM-DD    # ISO date — affiche "May 2026" sur la home
-featureimage: "bear.jpg"        # nom du fichier image dans ce dossier (ex: "cover.jpg")
-description: "Can cli-fi save the world?"         # problématique du chapitre (s'affiche en gros sous le titre)
+showTableOfContents: true
+# taught: YYYY-MM-DD
+featureimage: "bear.jpg"
+description: "Can cli-fi save the world?"
 lexicon:
-  # - term: "word"
-  #   definition: "sa définition"
-  #   stressed: "w*ord"   # l'astérisque précède la voyelle accentuée
+- term: "climate change"
+  definition: "changement climatique"
+  stressed: "cl*imate change"
+- term: "global warming"
+  definition: "réchauffement climatique"
+  stressed: "gl*obal w*arming"
+copyright: "<em>Credits to Let's Meet Up (2019) - Hatier</em>"
 ---
+<style>
+.image-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+@media (max-width: 768px) {
+  .image-pair { grid-template-columns: 1fr; }
+}
+</style>
 
-<!--
-  Structure recommandée d'un chapitre (modèle aboriginals — voir CLAUDE-NOTES.md) :
+## A - Three cli-fi novels
 
-    ## A - Titre de section          ← h2, JAMAIS h3
-    {{< fullscreen-image src="img1.jpg" >}}
+{{< gallery max_width="200px" >}}
 
-    ## B - Titre de section
-    {{< pdf src="doc.pdf" max_width="100%" >}}
 
-  Shortcodes utiles (tous en defaults — pas besoin de max_width/align) :
+## B - Definition of a genre
 
-    Image avec option fullscreen :
-      {{< fullscreen-image src="cover.jpg" >}}
+<div class="video-plus-card-wrapper mb-4" style="max-width:100%;">
 
-    Image avec card-caption :
-      {{< fullscreen-image src="cover.jpg" >}}
-      <div class="card">
-        <div class="card-body">
-          <p class="card-text text-justify">Légende.</p>
-        </div>
-      </div>
+{{< local-video src="lecture.mp4" max_width="100%" align="left">}}
 
-    Vidéo (toujours dans un wrapper, à 100%) :
-      <div class="video-plus-card-wrapper mb-4" style="max-width:100%;">
-      {{< local-video src="X.mp4" poster="X.png" max_width="100%" align="left">}}
-      <div class="card">
-        <div class="card-body">
-          <p class="card-text text-justify">Légende vidéo.</p>
-        </div>
-      </div>
-      </div>
+</div>
 
-    PDF (rasterisé en images empilées + bouton Download) :
-      {{< pdf src="doc.pdf" max_width="100%" >}}
 
-      ⚠️ Penser à lancer `python3 ~/Sync/scripts/convert_pdfs.py ~/Sync/sec`
-      après avoir ajouté un PDF, pour générer les images empilées.
+## C - Carbon Diary
 
-    Audio :
-      {{< audio src="X.mp3" width="100%" rounded="true" >}}
+{{< pdf src="Diaries.pdf" max_width="100%" max_pages="1" >}}
 
-    Spacer (uniquement entre 2 médias sans heading entre eux) :
-      {{< spacer height="1rem" >}}
 
-  Place tous les médias (images, pdf, mp3, mp4) dans CE dossier.
--->
+## D - Fiction vs. reality
+
+<div class="image-pair">
+<div>{{< fullscreen-image src="A.jpg" >}}</div>
+<div>{{< fullscreen-image src="B.jpg" >}}</div>
+</div>
+
+
+## E - Al Gore's hope to raise awareness
+
+<div class="video-plus-card-wrapper mb-4" style="max-width:100%;">
+
+{{< local-video src="Al Gore.mp4" max_width="100%" align="left">}}
+
+</div>
+
+
+## F - From cli-fi to change
+
+{{< pdf src="change-page-1.jpg" max_width="100%" max_pages="1" >}}

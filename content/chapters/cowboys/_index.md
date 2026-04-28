@@ -89,6 +89,7 @@ lexicon:
   definition: monter à cheval
   stressed: (to) r*ide a h*orse
 showTableOfContents: true
+copyright: "<em>Credits to </em>"
 ---
 
 {{< responsive-image src="timeline.png" >}}
@@ -97,7 +98,7 @@ showTableOfContents: true
 
 ### Document one
 
-{{< pdf src="Hero.pdf" max_width="100%" >}}
+{{< pdf src="Hero.pdf" max_width="100%" max_pages="1" >}}
 
 ### Document two
 
@@ -145,14 +146,14 @@ showTableOfContents: true
   </div>
 </div>
 
-{{< pdf src="p39.pdf" max_width="100%" >}}
+{{< pdf src="p39.pdf" max_width="100%" max_pages="1" >}}
 
 <!--
 
 ## C - Expanding the myth
 ### Document one
 
-{{< pdf src="p40.pdf" max_width="100%" >}}
+{{< pdf src="p40.pdf" max_width="100%" max_pages="1" >}}
 
 {{< audio src="p40.mp3" width="400px">}}
 
@@ -172,7 +173,7 @@ showTableOfContents: true
   </div>
 </div>
 
-{{< pdf src="p41.pdf" max_width="100%" >}}
+{{< pdf src="p41.pdf" max_width="100%" max_pages="1" >}}
 
 -->
 

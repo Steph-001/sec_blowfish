@@ -1,6 +1,7 @@
 ---
 title: Suspense Makers
 linkTitle: Suspense
+copyright: ""
 date: '2026-02-08T18:57:48+01:00'
 draft: false
 weight: 10
@@ -53,7 +54,7 @@ lexicon:
 
 ## D - The Lost Phone
 
-{{< pdf src="5_Lost Phone.pdf" max_width="100%" >}}
+{{< pdf src="5_Lost Phone.pdf" max_width="100%" max_pages="1" >}}
 
 
 ## E - The Shining
@@ -73,6 +74,6 @@ lexicon:
 
 <div class="video-plus-card-wrapper mb-4" style="max-width:100%;">
 
-{{< local-video src="7_shining.mp4" max_width="100%" align="left">}}
+{{< local-video src="shining.mp4" max_width="100%" align="left">}}
 
 </div>

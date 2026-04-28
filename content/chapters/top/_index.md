@@ -53,6 +53,7 @@ lexicon:
   definition: figure
   stressed: trick
 showTableOfContents: true
+copyright: "<em>Credits to </em>"
 ---
 ## A - No Pain no Gain
 
@@ -71,7 +72,7 @@ showTableOfContents: true
 
 {{< fullscreen-image src="abe.jpg" >}}
 
-{{< pdf src="abe_failure.pdf" max_width="100%" >}}
+{{< pdf src="abe_failure.pdf" max_width="100%" max_pages="1" >}}
 
 {{< spacer height="1rem" >}}
 

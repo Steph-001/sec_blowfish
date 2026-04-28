@@ -104,6 +104,7 @@ lexicon:
   definition: an Australian indigenous person.
   stressed: abor*igine
 showTableOfContents: true
+copyright: "<em>Credits to </em>"
 ---
 ## A - From generations to generations
 
@@ -122,7 +123,7 @@ showTableOfContents: true
   </div>
 </div>
 
-{{< pdf src="abc.pdf" max_width="100%" >}}
+{{< pdf src="abc.pdf" max_width="100%" max_pages="1" >}}
 
 
 
@@ -148,7 +149,7 @@ showTableOfContents: true
   </div>
 </div>
 
-{{< pdf src="munki.pdf" max_width="100%" >}}
+{{< pdf src="munki.pdf" max_width="100%" max_pages="1" >}}
 
 
 
@@ -210,5 +211,5 @@ showTableOfContents: true
   </div>
 </div>
 
-{{< pdf src="p131.pdf" max_width="100%" >}}
+{{< pdf src="p131.pdf" max_width="100%" max_pages="1" >}}
 

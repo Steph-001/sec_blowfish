@@ -9,7 +9,7 @@ title = "Secondes"
   isoCode = "en"
   rtl = false
   # logo = "img/logo.png"
-  description = "Welcome to your English Class Website. Find here all the documents you need for your course."
+  description = "Welcome to your English Class Website. Here you can find the documents we study in class, practise vocabulary, and review irregular verbs."
   copyright = "Copyright © 2026 Stéphane Jacquet."
   dateFormat = "January 2006"
 
